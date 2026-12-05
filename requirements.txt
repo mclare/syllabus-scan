@@ -1,0 +1,5 @@
+beautifulsoup4
+pdfplumber
+python-docx
+PyYAML>=6.0
+requests

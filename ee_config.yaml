@@ -1,0 +1,63 @@
+ollama_endpoint: http://localhost:11434/api/generate
+ollama_model: gemma4:12b-mlx
+
+timeout_seconds: 600
+max_context_tokens: 12288
+max_output_tokens: 2048
+max_char_limit: 36000
+
+# Based on https://brocku.ca/ccee/experiential-education/experiential-education-descriptions/
+ee_category_list:
+  - Labs
+  - Simulations
+  - Practicums
+  - Internships
+  - Co-operative Education (Co-op)
+  - Creative or Physical Practice
+  - Creative Performance or Exhibit
+  - Creative, Entrepreneurship, or Design Project
+  - Events
+  - Experiential Research Project (Undergraduate)
+  - Experiential Research Project (Graduate)
+  - Field Experience (Short Term)
+  - Field Experience (Long Term)
+  - International Field Experience (Short Term)
+  - International Field Experience (Long Term)
+  - Study Abroad or Exchange
+  - Teaching and/or Research Assistantships
+  - Service Learning / Community-Based Projects
+  - Consulting Projects
+  - Workplace/Site Visits & Spaces/Places Work
+
+external_partner_required_categories:
+  - Events
+  - Consulting Projects
+  - Service Learning / Community-Based Projects
+
+ee_categories_with_definitions: |
+  - Labs: Hands-on scientific, technical, or data experimentation in a laboratory setting.
+  - Simulations: Replicating real-world scenarios or systems to test decision-making and skills.
+  - Practicums: Supervised practical application of a discipline within a professional or clinical setting.
+  - Internships: Short-term or seasonal work placements offering direct exposure to a professional field.
+  - Co-operative Education (Co-op): Alternating terms of full-time study and paid professional work terms.
+  - Creative or Physical Practice: Developing artistic, technical, physical, or production skills through embodied practice.
+  - Creative Performance or Exhibit: Producing, curating, or participating in a live or virtual public art, music, dance, or theatre show. (CRITICAL: Must be hosted in a theatre, museum, or public space. Standard in-class student presentations do NOT count. Media submitted as an assignment with no indication of further distribution does NOT count. Regular work only with classmates or class groups does NOT count.)
+  - Creative, Entrepreneurship, or Design Project: Prototyping and testing real-world solutions for a business, scientific, or artistic problem.
+  - Events: Developing, managing, or attending community events to present projects and gather feedback. (CRITICAL: Only counts as an Event if it involves an External Partner. Does not count if there is no mention of an External Partner. Regular scheduled class events do NOT count. Regular work only with classmates or class groups does NOT count.)
+  - Experiential Research Project (Undergraduate): Completing a major research paper or thesis to solve a specific community or academic question.
+  - Experiential Research Project (Graduate): Conducting systematic investigation and discovery for a master's or doctoral thesis.
+  - Field Experience (Short Term): Structured field trips or fieldwork lasting under 20 hours within Canada.
+  - Field Experience (Long Term): Immersive fieldwork lasting 21 or more hours within Canada.
+  - International Field Experience (Short Term): Short-term study or fieldwork lasting under 20 hours outside of Canada.
+  - International Field Experience (Long Term): Immersive study or fieldwork lasting 21 or more hours outside of Canada.
+  - Study Abroad or Exchange: Studying at an international partner institution for an academic term.
+  - Teaching and/or Research Assistantships: Gaining hands-on academic support, grading, or lab-facilitation experience.
+  - Service Learning / Community-Based Projects: Partnering with local organizations or non-profits to address real-world community needs. (CRITICAL: Requires an explicit external community organization or non-profit partner.)
+  - Consulting Projects: Working with external clients or businesses to deliver strategic, marketing, or analytical recommendations. (CRITICAL: Requires an explicit external client or business partner.)
+  - Workplace/Site Visits & Spaces/Places Work: Direct engagement with physical environments, archives, or regional organizations.
+
+supported_extensions:
+  - .pdf
+  - .docx
+  - .html
+  - .htm

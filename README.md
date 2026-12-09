@@ -67,13 +67,24 @@ This reads `ee_results.csv` from the current directory and writes
 
 ## Environment Variables & Configuration
 
-Currently in ee_config.yaml. Defaulting to gemma4:12b-mlx to be run on Apple silicon.
+Currently in ee_config.yaml.
+
+### Technical Configuration
+
+Defaulting to gemma4:12b-mlx to be run on Apple silicon.
 
 OLLAMA_MODEL: Model tag to run (defaults to "gemma4:12b-mlx" in ee_common.py)
 .
 OLLAMA_ENDPOINT: Ollama generate API URL (defaults to "http://localhost:11434/api/generate")
 
 In ee_common.py, MAX_CONTEXT_TOKENS (12288), MAX_OUTPUT_TOKENS (2048), MAX_CHAR_LIMIT (36000), and TIMEOUT_SECONDS (600) can be tuned for your hardware and memory budget.
+
+### Functional Configurations
+
+ee_category_list Describes the categories of experiential education opportunities.
+
+ee_categories_with_definitions defines the ee_category_list. It's a little more refined than [Brock University Senate approved experiential education definitions](https://brocku.ca/ccee/experiential-education/experiential-education-descriptions/) to prevent misidentification.
+
 
 ## Resumption & Error Handling
 
